@@ -1,0 +1,10 @@
+{
+  "unit": "s",
+  "runs": [
+    { "run": 1, "full": 12.9, "incremental": 2.1 },
+    { "run": 2, "full": 12.4, "incremental": 1.8 },
+    { "run": 3, "full": 12.1, "incremental": 1.9 },
+    { "run": 4, "full": 12.6, "incremental": 1.7 },
+    { "run": 5, "full": 12.4, "incremental": 1.8 }
+  ]
+}

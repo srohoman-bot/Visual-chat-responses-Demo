@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f5f6f8;
+  color: #1f2328;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 16px;
+}
+
+.cards {
+  display: flex;
+  gap: 16px;
+}
+
+.card {
+  position: relative;
+  flex: 1;
+  height: 180px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 8px 0;
+}
+
+.price span {
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* 価格の右横に置いたつもりが、価格が長いカードでは文字に重なる */
+.cta {
+  position: absolute;
+  top: 88px;
+  left: 110px;
+  padding: 8px 16px;
+  background: #0969da;
+  color: #fff;
+  border: 0;
+  border-radius: 6px;
+}

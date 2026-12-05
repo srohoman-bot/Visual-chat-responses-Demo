@@ -1,0 +1,11 @@
+{
+  "name": "visual-chat-responses-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VS Code の Visual chat responses（/html-preview・/vscode-ui）と画面添付を検証するためのデモ環境",
+  "scripts": {
+    "start": "python3 -m http.server 8080 --directory web",
+    "median": "node scripts/median.js",
+    "reset": "git checkout -- web/style.css"
+  }
+}
