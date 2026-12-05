@@ -42,3 +42,31 @@ README の3つのデモで使うプロンプトです。そのままコピーし
 ```
 
 撮り直すときは `npm run reset` で `web/style.css` を元に戻します。
+
+## 活用デモ: 資格の学習（記事の「活用アイデア」）
+
+材料は `study/` にあります。`study/mock-exam-results.json` はサンプルデータで、実際の試験の結果ではありません。
+
+### 学1. 分野別の正答率を棒グラフにする（`/vscode-ui`）
+
+```text
+/vscode-ui study/mock-exam-results.json を読んで、分野ごとの正答率（%）を棒グラフにして。70%未満の分野には Badge で「要復習」と示して。ファイルは変更しないで。
+```
+
+正解: Git の基本 80 / GitHub の機能 70 / コラボレーション 90 / GitHub Actions 50 / セキュリティ 60。70% 未満は GitHub Actions とセキュリティ。
+
+### 学2. ブランチ戦略を、図つきで比較する（`/html-preview`）
+
+```text
+/html-preview study/notes/github-flow-vs-git-flow.md を、ブランチの流れが分かる図つきで比較して。ファイルは変更しないで。
+```
+
+Save HTML で保存すると、オフラインで見返せる復習資料になります。
+
+### 学3. 折りたたみの確認問題を作る（`/html-preview`）
+
+```text
+/html-preview study/notes/github-flow-vs-git-flow.md の内容から、確認問題を5問作って。答えと解説は details で折りたたんで。ファイルは変更しないで。
+```
+
+スクリプトは動かないので、「問題を見る → 折りたたみを開いて答えを見る」だけの暗記カードになります。

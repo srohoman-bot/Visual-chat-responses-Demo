@@ -22,6 +22,7 @@ Qiita 記事の撮影用に作っています。依存パッケージはあり�
 ├─ web/                    デモ3（画面添付）の材料。わざとレイアウトを崩した料金プランのページ
 │  ├─ index.html
 │  └─ style.css
+├─ study/                  活用デモ（資格の学習）の材料。サンプルの模擬試験結果と、ブランチ戦略のメモ
 ├─ scripts/median.js       デモ1の正解（中央値）を計算する
 ├─ PROMPTS.md              3つのデモのプロンプト集
 └─ package.json            npm run start / median / reset
@@ -49,7 +50,7 @@ code .
 | 2 | `/html-preview` | `docs/cache-options.md` | 2つのキャッシュ方式を、表と図で比較してもらう |
 | 3 | 画面添付 + Mark Up | `web/` | 崩れたレイアウトを、画面ごと渡して直してもらう |
 
-プロンプトは [PROMPTS.md](./PROMPTS.md) にあります。
+プロンプトは [PROMPTS.md](./PROMPTS.md) にあります。活用デモ（資格の学習）のプロンプトも入っています。
 
 ### デモ3の崩れ
 

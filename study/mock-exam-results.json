@@ -1,0 +1,11 @@
+{
+  "note": "サンプルデータです。実際の試験の結果ではありません。",
+  "exam": "模擬試験（サンプル）",
+  "domains": [
+    { "name": "Git の基本", "questions": 10, "correct": 8 },
+    { "name": "GitHub の機能", "questions": 10, "correct": 7 },
+    { "name": "コラボレーション", "questions": 10, "correct": 9 },
+    { "name": "GitHub Actions", "questions": 10, "correct": 5 },
+    { "name": "セキュリティ", "questions": 10, "correct": 6 }
+  ]
+}
